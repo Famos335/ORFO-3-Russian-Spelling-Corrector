@@ -1,0 +1,17 @@
+* text=auto
+*.EXE binary
+*.COM binary
+*.SYS binary
+*.CPI binary
+*.BIN binary
+*.bin binary
+*.rom binary
+*.F5 binary
+*.ZIP binary
+*.zip binary
+*.RAR binary
+*.rar binary
+*.DRV binary
+*.VOC binary
+*.DIC binary
+
